@@ -1,0 +1,21 @@
+{
+  "name": "call-me-maybe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude's blocked. It rings you, explains the fork in 20 seconds, and your spoken answer lands in its own question. No phone number needed. Built on ElevenLabs Agents.",
+  "type": "module",
+  "bin": {
+    "call-me-maybe": "bin/call-me-maybe.mjs"
+  },
+  "files": ["bin", "src", "docs/cmm-crypto.js", "hooks", "skills", ".claude-plugin"],
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "author": "nicovlr",
+  "license": "MIT",
+  "repository": "https://github.com/nicovlr/call-me-maybe",
+  "keywords": ["claude-code", "codex", "elevenlabs", "voice", "agent-skills", "mcp", "webrtc", "askuserquestion"]
+}

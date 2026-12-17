@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+# never commit a real config (it holds the pairing key and PIN hash)
+config.json
