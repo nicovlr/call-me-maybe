@@ -95,7 +95,7 @@ free. `--dry-run` costs nothing.
   microphone.
 - The PIN is spoken, so it ends up in the ElevenLabs transcript.
 - Multi-select questions stay in the terminal.
-- The hook waits up to 10 minutes for the call.
+- The hook waits about 9 minutes for the call (its timeout is 600 s).
 - The phone page is served from nicovlr.github.io. You can host your own copy of `docs/` and use
   `pair --page-url`.
 - Spoken answers are matched in English and some French.
