@@ -49,12 +49,11 @@ export function matchOption(spoken, labels) {
   // 1. Exact label.
   const exact = L.indexOf(s);
   if (exact !== -1) return exact;
-  // 2. A label said inside the sentence ("SQLite please"). Longest wins; a tie is ambiguous.
-  const inside = L.map((l, i) => ({ i, n: l.length })).filter(({ i }) => hasPhrase(s, L[i]));
-  if (inside.length) {
-    inside.sort((a, b) => b.n - a.n);
-    return inside.length === 1 || inside[0].n > inside[1].n ? inside[0].i : null;
-  }
+  // 2. A label said inside the sentence ("SQLite please"). A label nested in a longer one that was
+  //    also said ("SQL" in "SQL Server") does not count. Two different labels said: ambiguous.
+  const inside = L.map((_, i) => i).filter((i) => hasPhrase(s, L[i]));
+  const outer = inside.filter((i) => !inside.some((j) => j !== i && L[j] !== L[i] && hasPhrase(L[j], L[i])));
+  if (inside.length) return outer.length === 1 ? outer[0] : null;
   // 3. The sentence is part of exactly one label ("postgres" for "Postgres (recommended)").
   if (!/^(the|a|an|one|option|it|that|this)$/.test(s)) {
     const partOf = L.map((_, i) => i).filter((i) => hasPhrase(L[i], s));
