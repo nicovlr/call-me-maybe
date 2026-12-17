@@ -3,7 +3,7 @@
   "name": "call-me-maybe",
   "displayName": "call-me-maybe",
   "version": "0.1.0",
-  "description": "Claude's blocked. It rings you, explains the fork in 20 seconds, and your spoken answer lands in its own AskUserQuestion. No phone number needed: WebRTC in your phone's browser, on ElevenLabs Agents. Twilio optional. Only when away mode is on.",
+  "description": "Calls your phone when Claude Code asks a question while away mode is on, and puts your spoken answer back into AskUserQuestion. ElevenLabs Agents over WebRTC, no phone number needed; Twilio optional.",
   "author": {
     "name": "nicovlr",
     "url": "https://github.com/nicovlr"
@@ -11,5 +11,14 @@
   "homepage": "https://github.com/nicovlr/call-me-maybe",
   "repository": "https://github.com/nicovlr/call-me-maybe",
   "license": "MIT",
-  "keywords": ["elevenlabs", "voice", "phone", "askuserquestion", "hooks", "mcp", "webrtc", "away-mode"]
+  "keywords": [
+    "elevenlabs",
+    "voice",
+    "phone",
+    "askuserquestion",
+    "hooks",
+    "mcp",
+    "webrtc",
+    "away-mode"
+  ]
 }

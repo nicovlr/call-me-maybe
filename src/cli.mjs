@@ -7,7 +7,7 @@ import { askByPhone } from './ask.mjs';
 import { runClaudeHook } from './hook.mjs';
 import { runMcpStdio } from './mcp.mjs';
 
-const HELP = `call-me-maybe: Claude rings you when it is stuck.
+const HELP = `call-me-maybe: answer Claude Code questions by phone while you are away.
 
   call-me-maybe setup [--pin 1234] [--voice-id ID] [--language en] [--llm NAME] [--dry-run]
                       [--mode webrtc|twilio] [--phone-number-id ID --to +33...] [--force]

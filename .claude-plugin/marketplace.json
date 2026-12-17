@@ -4,12 +4,12 @@
     "name": "nicovlr",
     "url": "https://github.com/nicovlr"
   },
-  "description": "Claude rings your phone when it's stuck on a decision and you're away.",
+  "description": "Calls your phone when Claude Code asks a question while you're away.",
   "plugins": [
     {
       "name": "call-me-maybe",
       "source": "./",
-      "description": "Answers Claude Code's AskUserQuestion by voice, on your phone, when away mode is on. ElevenLabs Agents, WebRTC, no phone number."
+      "description": "Calls your phone when Claude Code asks a question while away mode is on, and puts your spoken answer back into AskUserQuestion. ElevenLabs Agents over WebRTC, no phone number needed; Twilio optional."
     }
   ]
 }

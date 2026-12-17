@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Claude's blocked. It rings you, explains the fork in 20 seconds, and your spoken answer lands in its own question. No phone number needed.">
-  <title>call-me-maybe: Claude rings you when it's stuck</title>
+  <meta name="description" content="Calls your phone when Claude Code asks a question while you're away, and puts your spoken answer back into AskUserQuestion.">
+  <title>call-me-maybe</title>
   <style>
     :root { color-scheme: dark; font-family: -apple-system, system-ui, sans-serif; }
     body { margin: 0; background: #14110f; color: #f4ede4; line-height: 1.55; }
@@ -22,10 +22,10 @@
 <body>
   <main>
     <h1>call-me-<span>maybe</span></h1>
-    <p class="lede">Your coding agent has your number now. It promises to only use it when it's stuck.</p>
+    <p class="lede">Answer Claude Code's questions by phone while you're away.</p>
     <p>Claude hits a fork while you're out. Your phone buzzes. A voice asks one question. You say "SQLite". The answer lands in Claude's own question, and it carries on. No phone number, no Twilio, no ngrok: the call runs in your phone's browser, on ElevenLabs Agents.</p>
 
-    <h2>Fifteen seconds</h2>
+    <h2>Example</h2>
     <div class="script">
       <p><span class="who">Terminal</span>Claude asks: Postgres or SQLite?</p>
       <p><span class="who">Phone</span>buzz. "Claude calling."</p>
@@ -38,12 +38,12 @@
 <pre>export ELEVENLABS_API_KEY=...
 call-me-maybe setup --pin 4821
 call-me-maybe pair        # open the link on your phone once
-call-me-maybe away on     # now Claude may ring you</pre>
+call-me-maybe away on     # calls are allowed for 8 hours</pre>
 
     <h2>What it will never do</h2>
     <p>Answer a permission prompt. Pick something that wasn't offered. Send your question in clear text through a push server. Put your PIN in a prompt.</p>
 
-    <p><a href="https://github.com/nicovlr/call-me-maybe">Code, setup and honest limits on GitHub</a></p>
+    <p><a href="https://github.com/nicovlr/call-me-maybe">Code, setup and limits on GitHub</a></p>
   </main>
 </body>
 </html>
