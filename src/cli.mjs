@@ -103,7 +103,7 @@ async function setup(o, env) {
   if (o['page-url']) cfg.pageUrl = o['page-url'];
   if (o['phone-number-id']) cfg.twilio.phoneNumberId = o['phone-number-id'];
   if (o.to) {
-    if (!/^\+\d{6,15}$/.test(o.to)) throw new Error('--to must look like +33612345678');
+    if (!/^\+\d{6,15}$/.test(o.to)) throw new Error('--to must look like +15555550123');
     cfg.twilio.toNumber = o.to;
   }
   const pin = o.pin ?? env.CALL_ME_MAYBE_PIN;

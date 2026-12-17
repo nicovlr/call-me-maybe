@@ -66,7 +66,7 @@ Make sure `ELEVENLABS_API_KEY` reaches the server's environment.
 **Real phone calls (optional).** Import a Twilio number in ElevenLabs, then:
 
 ```bash
-call-me-maybe setup --mode twilio --phone-number-id <id> --to +33612345678
+call-me-maybe setup --mode twilio --phone-number-id <id> --to +15555550123
 ```
 
 Set a PIN for this mode. Anyone can pick up a ringing phone.
