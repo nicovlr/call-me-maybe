@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "call-me-maybe",
+  "displayName": "call-me-maybe",
+  "version": "0.1.0",
+  "description": "Claude's blocked. It rings you, explains the fork in 20 seconds, and your spoken answer lands in its own AskUserQuestion. No phone number needed: WebRTC in your phone's browser, on ElevenLabs Agents. Twilio optional. Only when away mode is on.",
+  "author": {
+    "name": "nicovlr",
+    "url": "https://github.com/nicovlr"
+  },
+  "homepage": "https://github.com/nicovlr/call-me-maybe",
+  "repository": "https://github.com/nicovlr/call-me-maybe",
+  "license": "MIT",
+  "keywords": ["elevenlabs", "voice", "phone", "askuserquestion", "hooks", "mcp", "webrtc", "away-mode"]
+}

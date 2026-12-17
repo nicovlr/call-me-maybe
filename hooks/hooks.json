@@ -1,0 +1,17 @@
+{
+  "description": "call-me-maybe: when away mode is on, answer AskUserQuestion by phone. Prints nothing otherwise, so the normal dialog shows.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/call-me-maybe.mjs\" hook claude",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

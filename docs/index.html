@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Claude's blocked. It rings you, explains the fork in 20 seconds, and your spoken answer lands in its own question. No phone number needed.">
+  <title>call-me-maybe: Claude rings you when it's stuck</title>
+  <style>
+    :root { color-scheme: dark; font-family: -apple-system, system-ui, sans-serif; }
+    body { margin: 0; background: #14110f; color: #f4ede4; line-height: 1.55; }
+    main { max-width: 640px; margin: 0 auto; padding: 4rem 1.5rem; }
+    h1 { font-size: 2.2rem; margin: 0 0 .5rem; }
+    h1 span { color: #d97757; }
+    h2 { font-size: 1.1rem; margin-top: 2.5rem; color: #d97757; }
+    .lede { font-size: 1.2rem; color: #d8cfc4; }
+    pre { background: #2a2420; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+    a { color: #e8a07f; }
+    .script p { margin: .3rem 0; }
+    .who { color: #b9ada0; display: inline-block; width: 5.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>call-me-<span>maybe</span></h1>
+    <p class="lede">Your coding agent has your number now. It promises to only use it when it's stuck.</p>
+    <p>Claude hits a fork while you're out. Your phone buzzes. A voice asks one question. You say "SQLite". The answer lands in Claude's own question, and it carries on. No phone number, no Twilio, no ngrok: the call runs in your phone's browser, on ElevenLabs Agents.</p>
+
+    <h2>Fifteen seconds</h2>
+    <div class="script">
+      <p><span class="who">Terminal</span>Claude asks: Postgres or SQLite?</p>
+      <p><span class="who">Phone</span>buzz. "Claude calling."</p>
+      <p><span class="who">Voice</span>"Hi, it's Claude. Quick one: Postgres or SQLite?"</p>
+      <p><span class="who">You</span>"SQLite."</p>
+      <p><span class="who">Terminal</span>SQLite is picked. Claude carries on.</p>
+    </div>
+
+    <h2>Try it</h2>
+<pre>export ELEVENLABS_API_KEY=...
+call-me-maybe setup --pin 4821
+call-me-maybe pair        # open the link on your phone once
+call-me-maybe away on     # now Claude may ring you</pre>
+
+    <h2>What it will never do</h2>
+    <p>Answer a permission prompt. Pick something that wasn't offered. Send your question in clear text through a push server. Put your PIN in a prompt.</p>
+
+    <p><a href="https://github.com/nicovlr/call-me-maybe">Code, setup and honest limits on GitHub</a></p>
+  </main>
+</body>
+</html>
